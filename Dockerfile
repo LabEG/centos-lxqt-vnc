@@ -1,5 +1,5 @@
 
-FROM fedora:44
+FROM fedora:45
 
 
 LABEL maintainer="labeg@mail.ru" \
